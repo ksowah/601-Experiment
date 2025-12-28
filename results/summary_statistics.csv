@@ -1,0 +1,5 @@
+,download_mbps,download_mbps,download_mbps,download_mbps,download_mbps,upload_mbps,upload_mbps,upload_mbps,upload_mbps,ping_ms,ping_ms,ping_ms,ping_ms
+,mean,std,min,max,count,mean,std,min,max,mean,std,min,max
+connection_type,,,,,,,,,,,,,
+Non-VPN,63.95666666666667,3.825001089324462,60.13,67.78,3,58.96333333333333,21.35410343080068,34.83,75.41,13.19,2.0433061444629383,10.94,14.93
+VPN,30.423333333333332,16.368580675591073,15.79,48.1,3,12.229999999999999,4.985488942922249,7.92,17.69,226.97666666666666,20.409354064578654,203.41,238.79

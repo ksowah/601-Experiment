@@ -1,0 +1,7 @@
+test_number,timestamp,connection_type,download_mbps,upload_mbps,ping_ms,server_location
+2,2025-12-24 10:23:51,VPN,48.1,17.69,238.79,"Brooklyn, NY"
+1,2025-12-24 10:24:58,Non-VPN,60.13,34.83,10.94,Accra
+1,2025-12-24 10:28:51,Non-VPN,63.96,75.41,13.7,Accra
+24,2025-12-24 10:29:27,Non-VPN,67.78,66.65,14.93,Accra
+24,2025-12-24 10:31:14,VPN,27.38,7.92,238.73,"Secaucus, NJ"
+1,2025-12-24 10:31:56,VPN,15.79,11.08,203.41,"New York, NY"
